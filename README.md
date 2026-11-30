@@ -41,7 +41,7 @@ DeepTCR is a powerful Python package with a comprehensive collection of **unsupe
 
 ## 🎯 **Verified Functionality**
 
-### **📊 Testing Results (August 25, 2024)**
+### **📊 Testing Results (August 25, 2025)**
 - ✅ **11/11 Tutorials Working** (100% success rate)
 - ✅ **GPU Acceleration Confirmed** (Apple Metal)
 - ✅ **2+ Hours Continuous Testing** (No crashes)
@@ -249,10 +249,10 @@ If you use this modernized DeepTCR version, please cite both:
 
 **This Modernized Version:**
 ```bibtex
-@software{deeptcr_modernized2024,
+@software{deeptcr_modernized2025,
   title={DeepTCR - Fully Working \& Modernized Version},
   author={Research Team},
-  year={2024},
+  year={2025},
   url={https://github.com/MateenahJAHAN/Deep-TCR---All-tutorial-working}
 }
 ```
